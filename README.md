@@ -1,4 +1,4 @@
-Hi, I'm Sirine👋
+Hi, I'm Sirine
 
 Software engineering student  Frontend + Django · Recovering vibe coder 🌱
 
